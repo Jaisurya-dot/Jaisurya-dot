@@ -21,6 +21,10 @@
   <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" />
   <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" />
   <img src="https://img.shields.io/badge/MCP-6E56CF?style=for-the-badge&logoColor=white" />
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
 </p>
 
 ### 🎯 Current Focus
@@ -29,11 +33,20 @@
 - Data Structures and Algorithms
 - Open-source contributions
 
+
 ### 🤝 Connect With Me
 
-- **GitHub:** [Jaisurya-dot](https://github.com/Jaisurya-dot)
-- **LinkedIn:** [jaisurya-s-b4878028b](https://www.linkedin.com/in/jaisurya-s-b4878028b/)
-- **Email:** [Jaibrother18@gmail.com](mailto:Jaibrother18@gmail.com)
+<p align="left">
+  <a href="https://github.com/Jaisurya-dot">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/jaisurya-s-b4878028b/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:Jaibrother18@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+</p>
 
 ---
 
