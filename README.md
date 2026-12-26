@@ -34,4 +34,4 @@ An educational technology platform focused on:
 - Improve software engineering skills
 
 ## 📫 Connect
-- GitHub: https://github.com/24f3004067-design
+- GitHub: https://github.com/Jaisurya-dot
