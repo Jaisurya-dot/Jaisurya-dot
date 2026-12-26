@@ -1,37 +1,19 @@
+Hi, I'm Jai Surya 👋
+Full Stack Developer | AI Engineering Enthusiast
+IIT Madras BS Data Science student.
 
-# Hi, I'm Jai Surya 👋
+About Me
+- Full Stack Development
+- AI and Machine Learning
+- Open-source contributions
+Tech Stack
+Python
+React
+TypeScript
+FastAPI
+PostgreSQL
+Docker
 
-### Full Stack Developer | AI Engineering Enthusiast
+Featured Project: AI School OS
 
-I build practical software applications using
-modern web technologies and AI.
-
-## 🎓 About Me
-- IIT Madras BS Data Science student
-- Full Stack Developer
-- Interested in AI and Machine Learning
-- Exploring Open Source and GSoC 2027
-
-## 🛠️ Tech Stack
-- Languages: Python, JavaScript, TypeScript, SQL
-- Frontend: React, HTML, CSS, Tailwind CSS
-- Backend: FastAPI, Node.js
-- Database: PostgreSQL, Supabase
-- Tools: Git, GitHub, Docker
-
-## 🚀 Featured Project
-### AI School OS
-An educational technology platform focused on:
-- OMR examination evaluation
-- Exam analytics
-- Student learning gap detection
-- AI-generated recommendations
-
-## 🎯 Current Goals
-- Contribute to open-source projects
-- Prepare for GSoC 2027
-- Build production-ready applications
-- Improve software engineering skills
-
-## 📫 Connect
-- GitHub: https://github.com/Jaisurya-dot
+AI-powered examination and learning intelligence platform.
