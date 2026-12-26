@@ -1,16 +1,37 @@
-## Hi there 👋
 
-<!--
-**Jaisurya-dot/Jaisurya-dot** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Jai Surya 👋
 
-Here are some ideas to get you started:
+### Full Stack Developer | AI Engineering Enthusiast
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I build practical software applications using
+modern web technologies and AI.
+
+## 🎓 About Me
+- IIT Madras BS Data Science student
+- Full Stack Developer
+- Interested in AI and Machine Learning
+- Exploring Open Source and GSoC 2027
+
+## 🛠️ Tech Stack
+- Languages: Python, JavaScript, TypeScript, SQL
+- Frontend: React, HTML, CSS, Tailwind CSS
+- Backend: FastAPI, Node.js
+- Database: PostgreSQL, Supabase
+- Tools: Git, GitHub, Docker
+
+## 🚀 Featured Project
+### AI School OS
+An educational technology platform focused on:
+- OMR examination evaluation
+- Exam analytics
+- Student learning gap detection
+- AI-generated recommendations
+
+## 🎯 Current Goals
+- Contribute to open-source projects
+- Prepare for GSoC 2027
+- Build production-ready applications
+- Improve software engineering skills
+
+## 📫 Connect
+- GitHub: https://github.com/24f3004067-design
